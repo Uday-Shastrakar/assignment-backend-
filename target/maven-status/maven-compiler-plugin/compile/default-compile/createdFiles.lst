@@ -1,0 +1,17 @@
+com\gler\assignment\config\SwaggerConfig.class
+com\gler\assignment\service\ForecastService.class
+com\gler\assignment\AssignmentApplication.class
+com\gler\assignment\controller\TextReplaceController.class
+com\gler\assignment\config\WebClientConfig.class
+com\gler\assignment\exception\UpstreamException.class
+com\gler\assignment\dto\ErrorResponse$ErrorResponseBuilder.class
+com\gler\assignment\dto\ForecastRequest.class
+com\gler\assignment\dto\ForecastResponse.class
+com\gler\assignment\dto\ErrorResponse.class
+com\gler\assignment\exception\BadRequestException.class
+com\gler\assignment\service\ForecastService$WeatherData.class
+com\gler\assignment\service\TextReplaceService.class
+com\gler\assignment\exception\GlobalExceptionHandler.class
+com\gler\assignment\controller\ForecastController.class
+com\gler\assignment\entity\Forecast.class
+com\gler\assignment\repository\ForecastRepository.class

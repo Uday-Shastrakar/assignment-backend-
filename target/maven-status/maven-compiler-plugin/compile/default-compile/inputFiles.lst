@@ -1,0 +1,15 @@
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\AssignmentApplication.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\config\SwaggerConfig.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\config\WebClientConfig.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\controller\ForecastController.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\controller\TextReplaceController.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\dto\ErrorResponse.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\dto\ForecastRequest.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\dto\ForecastResponse.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\entity\Forecast.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\exception\BadRequestException.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\exception\GlobalExceptionHandler.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\exception\UpstreamException.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\repository\ForecastRepository.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\service\ForecastService.java
+C:\Users\HP\OneDrive\Desktop\assignment\assignment-backend\src\main\java\com\gler\assignment\service\TextReplaceService.java

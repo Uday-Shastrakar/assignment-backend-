@@ -1,0 +1,6 @@
+com\gler\assignment\AssignmentApplicationTests.class
+com\gler\assignment\controller\TextReplaceControllerTest.class
+com\gler\assignment\controller\ForecastControllerTest.class
+com\gler\assignment\integration\AssignmentIntegrationTest.class
+com\gler\assignment\service\ForecastServiceTest.class
+com\gler\assignment\service\TextReplaceServiceTest.class
